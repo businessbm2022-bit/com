@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Task Web</h1>
+    <div>
+        Bahaa Eldin Mohamed<br>
+        1221453
+    </div>
+</header>
+
+<h2 style="text-align:center;margin:20px;">Well Known Ports</h2>
+
+<div class="container">
+<table id="table">
+<tr>
+<th>Port</th><th>Service</th><th>Protocol</th><th>Usage</th>
+</tr>
+
+<tr onclick="show('FTP','File Transfer Protocol')">
+<td>20/21</td><td>FTP</td><td>TCP</td><td>File Transfer</td>
+</tr>
+
+<tr onclick="show('SSH','Secure Remote Access')">
+<td>22</td><td>SSH</td><td>TCP</td><td>Secure Access</td>
+</tr>
+
+<tr onclick="show('DNS','Domain Name System')">
+<td>53</td><td>DNS</td><td>TCP/UDP</td><td>Name Resolution</td>
+</tr>
+
+<tr onclick="show('HTTP','Web Browsing')">
+<td>80</td><td>HTTP</td><td>TCP</td><td>Web</td>
+</tr>
+
+<tr onclick="show('HTTPS','Secure Web Browsing')">
+<td>443</td><td>HTTPS</td><td>TCP</td><td>Secure Web</td>
+</tr>
+
+</table>
+</div>
+
+<div id="popup" class="popup">
+    <div class="box">
+        <h3 id="title"></h3>
+        <p id="desc"></p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
